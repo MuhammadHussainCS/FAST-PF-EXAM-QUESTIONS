@@ -1,0 +1,13 @@
+101 Burger 900.00
+102 Pizza 1200.00
+103 Sandwich 1050.00
+105 Tea 50.00
+106 Biryani 500.00
+107 Cake 1200.00
+108 Platter 10000.00
+109 Juice 200.00
+110 Burger 1000.00
+11 Pizza 1000.00
+112 Pasta 900.00
+113 Fries 600.00
+114 Coffee 250.00

@@ -1,0 +1,5 @@
+201 C_Programming 10 15
+202 Data_Structures 12 12
+203 Database 8 18
+204 Networks 15 13
+205 Algorithms 5 20

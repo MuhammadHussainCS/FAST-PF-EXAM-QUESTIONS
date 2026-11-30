@@ -1,0 +1,52 @@
+Practice Question: Banking Transaction & Account Management System
+A bank maintains records of its customers. Each customer has an account containing transaction details. You must develop a C program using structures to manage customer accounts.
+1. Structure Requirements
+Create these structures:
+
+Date
+- day
+- month
+- year
+Transaction
+- transaction ID
+- transaction type (1 = Deposit, 2 = Withdrawal)
+- amount
+- transaction date
+Account
+- account number
+- customer name
+- account type (1 = Savings, 2 = Current)
+- opening balance
+- total number of transactions
+- Array of 5 transactions
+2. Program Requirements
+1. Input the number of customers (1–15).
+2. Input complete account details for each customer.
+3. Each customer can have a maximum of 5 transactions.
+4. Process transactions in their given order.
+3. Transaction Rules
+Deposit:
+- Add the transaction amount to the account balance.
+Withdrawal:
+- If sufficient balance exists, deduct the amount.
+- Otherwise, reject the transaction and do not modify the balance.
+Additional condition:
+
+Savings accounts must maintain a minimum balance of Rs. 5,000 after every successful transaction.
+
+Current accounts do not have this restriction.
+4. Required Calculations
+After processing all transactions, display:
+1. Final balance of every customer.
+2. Total successful deposits across all customers.
+3. Total successful withdrawals across all customers.
+4. Number of rejected transactions.
+5. Customer with the highest final balance.
+6. Account number of the customer having the maximum number of successful transactions.
+7. Number of customers whose final balance is below their opening balance.
+5. Important Conditions
+- Use nested structures.
+- Use an array of structures.
+- Use functions for transaction processing and displaying results.
+- Do not use global variables.
+- A rejected transaction must not affect the account balance or successful transaction count.
