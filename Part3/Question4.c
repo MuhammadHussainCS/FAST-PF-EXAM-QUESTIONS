@@ -1,45 +1,66 @@
 #include <stdio.h>
-#include<string.h>
-int occurence(char str[][100],char motif[],int i,int n) {
-    if(str[n][i]=='\0') {
+#include <string.h>
+
+int occurence(char str[], char motif[], int i) {
+
+    if(str[i] == '\0') {
         return 0;
     }
+
     int len = strlen(motif);
-    if(strncmp(&str[n][i],motif,len)==0) {
-        return 1 + occurence(str,motif,i+len, n);
+
+    if(strncmp(&str[i], motif, len) == 0) {
+        return 1 + occurence(str, motif, i + len);
     }
-    return occurence(str,motif,i+1,n);
+
+    return occurence(str, motif, i + 1);
 }
+
 int main() {
+
     int n;
-    do{  
+
+    do {
         printf("\nEnter No of DNA: ");
         scanf("%d", &n);
         getchar();
-    } while(n<=0 || n>10);
+    } while(n <= 0 || n > 10);
+
     char dna[n][100];
+
     for(int i = 0; i < n; i++) {
-        printf("\nDNA %d sequence : ", i+1);
+        printf("\nDNA %d sequence: ", i + 1);
         scanf("%99s", dna[i]);
     }
+
     char motif[21];
-    printf("\nSerach Motif : ");
+
+    printf("\nSearch Motif: ");
     scanf("%20s", motif);
+
     int highestIndex = -1;
     int highest = -1;
     int noMotifC = 0;
+
     for(int i = 0; i < n; i++) {
-        int totalOccurence = occurence(dna,motif,0,i);
-        if(totalOccurence==0) {
+
+        int totalOccurence = occurence(dna[i], motif, 0);
+
+        if(totalOccurence == 0) {
             noMotifC++;
         }
-        if(totalOccurence>highest) {
+
+        if(totalOccurence > highest) {
             highest = totalOccurence;
             highestIndex = i;
-        } 
-        printf("\nSample %d : %d occurence",i+1,totalOccurence);
-   }
-   printf("\nHighest occurences : %d", highestIndex+1);
-   printf("\nSample Without Motif : %d", noMotifC);
+        }
+
+        printf("\nSample %d: %d occurrences", i + 1, totalOccurence);
+    }
+
+    printf("\n\nHighest occurrences: %d", highest);
+    printf("\nSample with highest occurrences: %d", highestIndex + 1);
+    printf("\nSamples without motif: %d", noMotifC);
+
     return 0;
 }
